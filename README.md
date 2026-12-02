@@ -12,8 +12,4 @@ I'm Megan Summers, a software engineer at GitHub based in Salt Lake City, UT �
 
 ⛷️ Skiing · 🏕️ Camping · 🚶‍♀️ Long walks · 🧺 Park picnics · 🎬 Movies
 
-<p align="center">
-  <img src="https://media.giphy.com/media/Qu10q8QxXtHkA73aCo/giphy.gif" alt="Funny animal gif" />
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b6cb0,100:2c9c8f&height=100&section=footer" width="100%" alt="" />
